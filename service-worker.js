@@ -1,3 +1,4 @@
+self.skipWaiting();
 /**
  * Welcome to your Workbox-powered service worker!
  *
@@ -367,7 +368,7 @@ self.__precacheManifest = [
   },
   {
     "url": "index.html",
-    "revision": "daae18791ace94211aaf147513c15b0a"
+    "revision": "978b7680dcc890859958c37928a8f8c9"
   },
   {
     "url": "logs/index.html",
