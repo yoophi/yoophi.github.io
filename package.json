@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "vuepress dev",
-    "build": "vuepress build"
+    "build": "vuepress build && node scripts/publish-home.js"
   },
   "devDependencies": {
     "@vuepress/plugin-pwa": "^1.8.2",
